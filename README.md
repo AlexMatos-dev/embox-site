@@ -59,6 +59,8 @@ As caixas exibidas nesta primeira versão são ilustrações vetoriais genérica
 
 ## Publicar no GitHub Pages
 
-O workflow em `.github/workflows/deploy-pages.yml` publica automaticamente a pasta estática `out` quando há push na branch `main`. No repositório, habilite **Settings > Pages > Source: GitHub Actions**. O site será público, mesmo com o código-fonte privado; publicar Pages a partir de um repositório privado depende do plano GitHub da conta.
+O workflow em `.github/workflows/deploy-pages.yml` publica automaticamente a pasta estática `out` quando há push na branch `main`. Com este repositório público, o GitHub Pages pode ser usado sem upgrade; tanto o site quanto o código-fonte ficam visíveis publicamente.
+
+URL do site: https://alexmatos-dev.github.io/embox-site/
 
 Para habilitar os links de WhatsApp, adicione o segredo `NEXT_PUBLIC_WHATSAPP_NUMBER` em **Settings > Secrets and variables > Actions** com o número comercial completo, apenas dígitos e código do país.
