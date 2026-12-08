@@ -1,5 +1,6 @@
 export const site = {
   name: "EmBox Caixas",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.emboxcaixas.com.br",
   city: "Euclides da Cunha — Bahia",
   instagram: "https://www.instagram.com/emboxcaixas/",
   // Configure NEXT_PUBLIC_WHATSAPP_NUMBER no arquivo .env.local.

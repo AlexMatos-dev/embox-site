@@ -56,3 +56,9 @@ As caixas exibidas nesta primeira versão são ilustrações vetoriais genérica
 - `src/components/`: cabeçalho, rodapé e ilustrações
 - `src/lib/site.ts`: dados básicos e link do WhatsApp
 - `src/app/sitemap.ts` e `robots.ts`: base técnica de SEO
+
+## Publicar no GitHub Pages
+
+O workflow em `.github/workflows/deploy-pages.yml` publica automaticamente a pasta estática `out` quando há push na branch `main`. No repositório, habilite **Settings > Pages > Source: GitHub Actions**. O site será público, mesmo com o código-fonte privado; publicar Pages a partir de um repositório privado depende do plano GitHub da conta.
+
+Para habilitar os links de WhatsApp, adicione o segredo `NEXT_PUBLIC_WHATSAPP_NUMBER` em **Settings > Secrets and variables > Actions** com o número comercial completo, apenas dígitos e código do país.
